@@ -30,4 +30,4 @@ Download the latest Windows build from the [Releases](../../releases) page, extr
 * **Language:** C#
 
 ## Looking Back
-I built this game early in my programming journey (10th grade). Looking at it today, I would design the codebase with cleaner architecture, better separation of concerns, and more modular C# components — but it remains a project I'm proud of seeing through from an idea to a complete, playable game.
+I built this game early in my programming journey (10th grade). Looking back today, there are a few things I would do differently: keep the code and assets much better organized, put more focus into the overall design, and polish the movement and sword mechanics to feel smoother and more fun. I would also spend much more time on performance optimization, as the game currently runs slowly on some machines and it noticeably affects the experience. Even so, it remains a project I'm proud of seeing through from an idea to a complete, playable game.
