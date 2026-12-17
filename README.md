@@ -7,6 +7,8 @@ A 3D first-person shooter (FPS) roguelike built independently in Unity during 10
 
 ## About the Game
 *It's Time* is a floor-based 3D FPS roguelike where you fight your way through rooms of hostile robots, gather loot, and push deeper into increasingly difficult floors.
+<img width="1517" height="842" alt="image" src="https://github.com/user-attachments/assets/a482b9a3-aea3-4169-bb30-a84813f2f97d" />
+<img width="1462" height="807" alt="image" src="https://github.com/user-attachments/assets/2641edd8-fce9-4270-ab34-f638f9431588" />
 
 ### Key Features
 * **Combat & Enemies:** Fast-paced first-person shooting against multiple types of attacking robots, culminating in a boss fight against a capybara.
